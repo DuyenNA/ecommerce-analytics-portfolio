@@ -1,5 +1,9 @@
 # NovaCart — E-commerce Analytics
 
+**▶ [Live dashboard](https://duyenna.github.io/ecommerce-analytics-portfolio/reports/dashboard.html)**
+ · **[Executive summary](https://duyenna.github.io/ecommerce-analytics-portfolio/reports/executive_summary.html)**
+ · no install needed, opens in any browser
+
 End-to-end analytics project on a synthetic online retailer: **raw extracts → cleaning →
 SQL warehouse → analysis notebooks → dashboard, Excel report and an executive summary.**
 
@@ -9,8 +13,8 @@ as a modelling exercise.
 
 | Deliverable | Open it with |
 |---|---|
-| **Interactive dashboard** — `reports/dashboard.html` | double-click, any browser, works offline |
-| **Executive summary** — `reports/executive_summary.html` (also `.md`) | double-click |
+| **Interactive dashboard** — `reports/dashboard.html` | [view online](https://duyenna.github.io/ecommerce-analytics-portfolio/reports/dashboard.html), or double-click locally (works offline) |
+| **Executive summary** — `reports/executive_summary.html` (also `.md`) | [view online](https://duyenna.github.io/ecommerce-analytics-portfolio/reports/executive_summary.html), or double-click locally |
 | **Monthly KPI workbook** — `reports/monthly_kpi_report.xlsx` | Excel / Numbers / Google Sheets |
 | **Analysis notebooks** — `notebooks/01`–`05` | Jupyter, VS Code, or read on GitHub (outputs are saved) |
 | **Customer segments** — `reports/customer_segments.csv` | the CRM hand-off |
@@ -78,7 +82,8 @@ ecommerce-analytics-portfolio/
 ## How to run it
 
 **Just want to look?** The generated data, executed notebooks and finished reports are already
-in the repository. Open `reports/dashboard.html` in a browser; no installation needed.
+in the repository. Open the [live dashboard](https://duyenna.github.io/ecommerce-analytics-portfolio/reports/dashboard.html)
+or `reports/dashboard.html` from a clone; no installation needed.
 
 **To rebuild everything yourself** you need Python 3.10 or newer (tested on 3.13) and, on
 Windows, the manual steps further down. Everything runs locally: no database server, no cloud
