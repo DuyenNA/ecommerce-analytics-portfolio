@@ -1,0 +1,16 @@
+table,issue,rows_affected,action,impact_if_ignored
+customers,signup_date delivered in two formats (ISO and DD/MM/YYYY),1366,Parsed both formats explicitly,Rows silently dropped or mis-dated by a naive parser
+customers,Country written in inconsistent case,1127,Normalised to Title Case,Same country split across several rows in group-bys
+customers,Missing city,1115,Filled with 'Unknown' (kept as its own group),Rows silently dropped from group-bys
+customers,Missing gender,932,Filled with 'Unknown' (kept as its own group),Rows silently dropped from group-bys
+customers,Acquisition channel label drift (paid_search vs Paid Search),693,Normalised to Title Case,Channel performance split across duplicate labels
+order_items,Exact duplicate rows from the export,553,Dropped,Units and revenue overstated
+orders,discount_amount missing where no coupon was used,437,Filled with 0.00,Revenue rows dropped by arithmetic on NULL
+orders,Exact duplicate rows from the export,341,Dropped,Revenue and order count overstated by ~1%
+customers,"Impossible birth_year (0, 1899, 2031)",262,"Set to NULL, age band = Unknown",Age segmentation skewed by nonsense ages
+order_items,Negative or zero quantity (refund artefacts),198,Quarantined for review,Negative revenue mixed into sales totals
+customers,Exact duplicate rows from the export,184,Dropped,Customer counts and per-customer averages overstated
+order_items,Zero unit price (free gift or missing price),175,Quarantined for review,AOV and margin understated
+orders,Orders left with no valid order lines after quarantine,77,Removed,"Orders counted with zero revenue, dragging AOV down"
+customers,Internal QA / test accounts,14,Removed from the analysis population,Fake orders counted as real customers
+orders,Discount larger than the remaining merchandise value,4,Capped the discount at the line value,Orders reporting negative net revenue

@@ -1,0 +1,222 @@
+product_id,product_name,category,subcategory,brand,unit_cost,list_price,launch_date,is_active
+P1001,Aurora Headphones Essential 2,Electronics,Headphones,Aurora,217.19,268.13,2024-07-03,1
+P1002,Nordvik Headphones Essential 7,Electronics,Headphones,Nordvik,165.97,207.8,2023-06-20,1
+P1003,Aurora Speaker Max 2,Electronics,Speaker,Aurora,130.62,178.85,2023-11-09,1
+P1004,Aurora Speaker Go 6,Electronics,Speaker,Aurora,155.52,195.67,2024-06-20,1
+P1005,Aurora Headphones Classic 4,Electronics,Headphones,Aurora,141.85,192.23,2024-09-23,1
+P1006,Juniper Headphones Studio 9,Electronics,Headphones,Juniper,164.4,218.82,2023-06-19,1
+P1007,Kestrel Headphones Essential 6,Electronics,Headphones,Kestrel,203.91,245.21,2023-06-12,1
+P1008,Castor Accessories Essential 7,Electronics,Accessories,Castor,135.43,180.48,2025-05-14,1
+P1009,Kestrel Speaker Max 7,Electronics,Speaker,Kestrel,163.53,206.47,2024-07-09,1
+P1010,Sable Speaker Pro 5,Electronics,Speaker,Sable,155.84,195.39,2024-01-26,1
+P1011,Halcyon Headphones Studio 9,Electronics,Headphones,Halcyon,69.64,92.26,2024-07-22,1
+P1012,Luma Speaker Go 5,Electronics,Speaker,Luma,153.58,184.25,2023-07-10,0
+P1013,Nordvik Headphones Lite 5,Electronics,Headphones,Nordvik,225.26,269.53,2024-04-30,1
+P1014,Kestrel Accessories Essential 8,Electronics,Accessories,Kestrel,158.11,206.9,2023-03-10,1
+P1015,Verity Headphones Pro 4,Electronics,Headphones,Verity,36.9,45.79,2023-01-15,1
+P1016,Nordvik Speaker Essential 8,Electronics,Speaker,Nordvik,126.73,156.87,2023-07-13,1
+P1017,Kestrel Accessories Pro 2,Electronics,Accessories,Kestrel,68.29,82.74,2023-01-08,1
+P1018,Nordvik Speaker Lite 2,Electronics,Speaker,Nordvik,83.63,111.16,2024-02-03,1
+P1019,Aurora Headphones Max 4,Electronics,Headphones,Aurora,113.3,147.47,2025-04-10,1
+P1020,Luma Headphones Max 9,Electronics,Headphones,Luma,124.43,160.68,2024-09-14,1
+P1021,Kestrel Smart Watch Pro 1,Electronics,Smart Watch,Kestrel,87.16,107.48,2024-06-27,1
+P1022,Aurora Smart Watch Essential 4,Electronics,Smart Watch,Aurora,58.94,80.46,2024-06-21,1
+P1023,Orbit Headphones Classic 4,Electronics,Headphones,Orbit,169.54,211.61,2023-08-05,1
+P1024,Marlowe Speaker Pro 2,Electronics,Speaker,Marlowe,166.6,197.81,2024-05-10,1
+P1025,Luma Speaker Studio 9,Electronics,Speaker,Luma,61.89,73.61,2022-11-15,1
+P1026,Castor Speaker Lite 5,Electronics,Speaker,Castor,75.87,93.64,2023-08-22,1
+P1027,Kestrel Speaker Pro 2,Electronics,Speaker,Kestrel,158.99,191.34,2024-08-17,1
+P1028,Aurora Speaker Essential 7,Electronics,Speaker,Aurora,28.09,34.67,2024-06-03,0
+P1029,Halcyon Headphones Go 1,Electronics,Headphones,Halcyon,220.95,292.24,2025-05-15,1
+P1030,Castor Smart Watch Go 3,Electronics,Smart Watch,Castor,56.93,68.29,2025-08-02,1
+P1031,Orbit Smart Watch Go 4,Electronics,Smart Watch,Orbit,45.63,55.8,2023-08-07,1
+P1032,Orbit Headphones Classic 4,Electronics,Headphones,Orbit,225.67,291.17,2023-06-23,0
+P1033,Verity Storage Studio 9,Home & Living,Storage,Verity,21.96,37.8,2023-10-12,1
+P1034,Pavo Kitchen Studio 6,Home & Living,Kitchen,Pavo,29.38,51.19,2024-01-27,1
+P1035,Orbit Kitchen Studio 4,Home & Living,Kitchen,Orbit,14.81,24.79,2023-11-14,1
+P1036,Juniper Lighting Max 6,Home & Living,Lighting,Juniper,23.96,42.61,2023-12-24,1
+P1037,Kestrel Bedding Classic 7,Home & Living,Bedding,Kestrel,30.79,52.13,2024-05-21,1
+P1038,Pavo Lighting Studio 4,Home & Living,Lighting,Pavo,22.82,39.72,2024-04-13,1
+P1039,Castor Bedding Go 4,Home & Living,Bedding,Castor,16.87,27.68,2024-09-25,1
+P1040,Luma Bedding Max 4,Home & Living,Bedding,Luma,11.76,21.76,2024-11-11,1
+P1041,Orbit Storage Pro 7,Home & Living,Storage,Orbit,73.24,121.05,2023-06-19,1
+P1042,Aurora Storage Essential 9,Home & Living,Storage,Aurora,59.9,103.87,2024-07-08,1
+P1043,Juniper Storage Lite 8,Home & Living,Storage,Juniper,61.78,107.45,2024-02-10,1
+P1044,Castor Bedding Studio 5,Home & Living,Bedding,Castor,28.84,50.2,2023-07-05,1
+P1045,Sable Lighting Max 7,Home & Living,Lighting,Sable,18.54,33.5,2023-10-11,1
+P1046,Aurora Storage Max 8,Home & Living,Storage,Aurora,21.89,36.2,2022-11-13,1
+P1047,Orbit Lighting Essential 4,Home & Living,Lighting,Orbit,66.89,114.48,2024-03-20,1
+P1048,Marlowe Storage Max 3,Home & Living,Storage,Marlowe,10.95,19.94,2025-08-07,1
+P1049,Orbit Kitchen Lite 1,Home & Living,Kitchen,Orbit,69.74,113.57,2023-07-31,1
+P1050,Marlowe Bedding Classic 2,Home & Living,Bedding,Marlowe,36.48,59.73,2024-03-02,0
+P1051,Verity Kitchen Essential 3,Home & Living,Kitchen,Verity,55.9,91.41,2023-07-09,1
+P1052,Juniper Kitchen Go 3,Home & Living,Kitchen,Juniper,26.03,43.37,2025-07-21,1
+P1053,Pavo Kitchen Essential 4,Home & Living,Kitchen,Pavo,45.53,82.49,2023-02-19,1
+P1054,Castor Lighting Essential 6,Home & Living,Lighting,Castor,49.31,86.81,2022-11-19,1
+P1055,Nordvik Storage Studio 5,Home & Living,Storage,Nordvik,50.98,87.59,2024-07-29,1
+P1056,Marlowe Storage Pro 5,Home & Living,Storage,Marlowe,46.93,76.85,2025-04-27,1
+P1057,Juniper Storage Lite 6,Home & Living,Storage,Juniper,72.29,131.33,2025-01-31,1
+P1058,Sable Footwear Go 4,Fashion,Footwear,Sable,12.74,26.59,2024-10-14,1
+P1059,Marlowe Bags Essential 6,Fashion,Bags,Marlowe,24.35,50.95,2024-01-16,1
+P1060,Verity Footwear Pro 9,Fashion,Footwear,Verity,43.49,95.3,2025-07-07,1
+P1061,Kestrel Women Apparel Classic 2,Fashion,Women Apparel,Kestrel,17.12,35.53,2025-03-08,1
+P1062,Verity Women Apparel Max 2,Fashion,Women Apparel,Verity,28.47,56.02,2025-04-18,0
+P1063,Marlowe Footwear Studio 1,Fashion,Footwear,Marlowe,47.12,96.98,2023-04-11,1
+P1064,Nordvik Footwear Max 8,Fashion,Footwear,Nordvik,33.33,69.19,2023-09-07,1
+P1065,Pavo Bags Pro 3,Fashion,Bags,Pavo,25.27,54.7,2023-07-10,1
+P1066,Luma Men Apparel Studio 5,Fashion,Men Apparel,Luma,7.82,17.03,2024-10-26,1
+P1067,Castor Men Apparel Lite 7,Fashion,Men Apparel,Castor,17.18,34.13,2023-03-04,1
+P1068,Pavo Women Apparel Pro 8,Fashion,Women Apparel,Pavo,14.7,31.7,2024-10-12,1
+P1069,Pavo Bags Pro 4,Fashion,Bags,Pavo,30.76,66.75,2025-07-18,1
+P1070,Castor Men Apparel Max 5,Fashion,Men Apparel,Castor,37.71,78.32,2023-05-11,1
+P1071,Castor Bags Pro 3,Fashion,Bags,Castor,44.25,94.91,2023-10-10,1
+P1072,Pavo Bags Go 7,Fashion,Bags,Pavo,48.63,107.94,2025-04-10,1
+P1073,Castor Men Apparel Pro 4,Fashion,Men Apparel,Castor,12.2,25.66,2023-08-07,1
+P1074,Marlowe Footwear Pro 9,Fashion,Footwear,Marlowe,9.51,20.43,2023-12-29,1
+P1075,Marlowe Men Apparel Max 8,Fashion,Men Apparel,Marlowe,21.33,45.04,2023-07-14,1
+P1076,Orbit Women Apparel Go 7,Fashion,Women Apparel,Orbit,14.87,33.28,2023-10-21,1
+P1077,Aurora Footwear Lite 8,Fashion,Footwear,Aurora,21.34,44.53,2024-05-11,1
+P1078,Sable Footwear Lite 7,Fashion,Footwear,Sable,27.71,53.61,2023-07-04,1
+P1079,Aurora Bags Lite 9,Fashion,Bags,Aurora,22.88,44.36,2025-07-22,1
+P1080,Marlowe Men Apparel Go 5,Fashion,Men Apparel,Marlowe,10.85,24.25,2023-10-19,1
+P1081,Castor Bags Studio 8,Fashion,Bags,Castor,14.07,27.32,2025-04-18,1
+P1082,Kestrel Men Apparel Go 2,Fashion,Men Apparel,Kestrel,37.9,77.31,2024-02-04,1
+P1083,Aurora Footwear Essential 7,Fashion,Footwear,Aurora,13.88,30.65,2024-06-08,1
+P1084,Luma Haircare Lite 4,Beauty,Haircare,Luma,7.15,15.96,2024-02-22,1
+P1085,Pavo Fragrance Pro 8,Beauty,Fragrance,Pavo,19.59,46.3,2025-07-01,1
+P1086,Castor Makeup Classic 5,Beauty,Makeup,Castor,21.23,51.71,2022-11-29,1
+P1087,Pavo Fragrance Studio 8,Beauty,Fragrance,Pavo,4.32,9.65,2025-03-08,1
+P1088,Kestrel Makeup Studio 3,Beauty,Makeup,Kestrel,16.31,37.75,2024-08-11,1
+P1089,Pavo Skincare Classic 9,Beauty,Skincare,Pavo,14.68,33.42,2024-04-03,1
+P1090,Pavo Haircare Pro 3,Beauty,Haircare,Pavo,21.08,50.45,2024-12-18,1
+P1091,Sable Fragrance Studio 5,Beauty,Fragrance,Sable,26.75,64.15,2024-06-27,1
+P1092,Nordvik Makeup Essential 4,Beauty,Makeup,Nordvik,17.05,41.74,2024-08-31,0
+P1093,Halcyon Fragrance Max 2,Beauty,Fragrance,Halcyon,16.7,41.05,2023-02-14,1
+P1094,Orbit Haircare Studio 3,Beauty,Haircare,Orbit,11.65,28.1,2025-05-01,1
+P1095,Marlowe Skincare Max 4,Beauty,Skincare,Marlowe,20.09,50.11,2025-03-31,1
+P1096,Sable Makeup Pro 6,Beauty,Makeup,Sable,9.28,20.54,2023-07-14,1
+P1097,Nordvik Haircare Go 3,Beauty,Haircare,Nordvik,21.49,53.44,2025-01-22,1
+P1098,Pavo Skincare Pro 6,Beauty,Skincare,Pavo,10.9,28.08,2025-01-23,1
+P1099,Aurora Makeup Essential 2,Beauty,Makeup,Aurora,18.0,41.03,2024-02-12,1
+P1100,Halcyon Skincare Pro 8,Beauty,Skincare,Halcyon,23.39,51.84,2025-03-23,1
+P1101,Marlowe Skincare Essential 9,Beauty,Skincare,Marlowe,26.54,61.96,2024-11-05,1
+P1102,Marlowe Makeup Go 4,Beauty,Makeup,Marlowe,13.86,32.74,2024-01-21,1
+P1103,Orbit Haircare Studio 5,Beauty,Haircare,Orbit,13.38,32.24,2023-11-25,1
+P1104,Nordvik Fragrance Lite 9,Beauty,Fragrance,Nordvik,7.88,19.16,2023-01-07,1
+P1105,Castor Makeup Studio 1,Beauty,Makeup,Castor,7.81,17.57,2025-07-25,1
+P1106,Verity Makeup Classic 9,Beauty,Makeup,Verity,11.82,26.66,2023-11-18,1
+P1107,Juniper Makeup Studio 9,Beauty,Makeup,Juniper,10.24,23.91,2022-12-03,1
+P1108,Aurora Cycling Go 3,Sports,Cycling,Aurora,40.74,71.35,2024-06-08,1
+P1109,Luma Fitness Max 6,Sports,Fitness,Luma,111.78,183.93,2023-04-17,1
+P1110,Juniper Cycling Pro 5,Sports,Cycling,Juniper,85.91,149.32,2024-02-03,1
+P1111,Juniper Team Sports Classic 8,Sports,Team Sports,Juniper,43.99,71.76,2024-04-29,1
+P1112,Kestrel Fitness Classic 2,Sports,Fitness,Kestrel,67.17,112.75,2022-11-14,1
+P1113,Luma Team Sports Classic 2,Sports,Team Sports,Luma,43.47,68.27,2023-12-18,1
+P1114,Orbit Fitness Studio 7,Sports,Fitness,Orbit,15.05,24.0,2023-08-30,1
+P1115,Verity Fitness Max 2,Sports,Fitness,Verity,36.8,60.69,2023-07-14,1
+P1116,Sable Team Sports Pro 9,Sports,Team Sports,Sable,23.32,36.0,2024-08-16,1
+P1117,Verity Outdoor Classic 4,Sports,Outdoor,Verity,41.15,70.88,2023-05-03,1
+P1118,Luma Fitness Studio 6,Sports,Fitness,Luma,57.93,88.05,2025-04-09,1
+P1119,Luma Cycling Classic 9,Sports,Cycling,Luma,51.18,81.36,2023-01-21,1
+P1120,Aurora Team Sports Essential 9,Sports,Team Sports,Aurora,43.81,66.86,2023-12-05,1
+P1121,Marlowe Fitness Go 6,Sports,Fitness,Marlowe,37.37,60.75,2025-08-08,1
+P1122,Aurora Outdoor Classic 5,Sports,Outdoor,Aurora,42.32,72.2,2023-12-08,1
+P1123,Castor Cycling Studio 7,Sports,Cycling,Castor,57.18,98.63,2023-08-24,1
+P1124,Verity Outdoor Studio 2,Sports,Outdoor,Verity,22.94,39.34,2023-09-20,1
+P1125,Luma Cycling Studio 7,Sports,Cycling,Luma,61.97,99.53,2024-04-10,1
+P1126,Pavo Cycling Go 2,Sports,Cycling,Pavo,45.24,78.27,2024-04-09,1
+P1127,Castor Fitness Go 3,Sports,Fitness,Castor,68.56,116.89,2024-11-14,1
+P1128,Verity Team Sports Max 4,Sports,Team Sports,Verity,82.49,127.96,2024-05-06,1
+P1129,Kestrel Team Sports Lite 4,Sports,Team Sports,Kestrel,62.82,100.88,2025-02-04,1
+P1130,Aurora Cycling Go 2,Sports,Cycling,Aurora,73.77,112.75,2023-08-25,1
+P1131,Pavo Outdoor Pro 7,Sports,Outdoor,Pavo,36.71,55.77,2022-12-31,1
+P1132,Kestrel Cycling Studio 6,Sports,Cycling,Kestrel,63.7,109.79,2025-01-25,1
+P1133,Pavo Fitness Pro 5,Sports,Fitness,Pavo,102.63,155.44,2023-06-15,1
+P1134,Nordvik Team Sports Go 8,Sports,Team Sports,Nordvik,26.3,45.61,2024-07-10,1
+P1135,Halcyon Outdoor Studio 2,Sports,Outdoor,Halcyon,30.25,49.45,2024-04-26,1
+P1136,Sable Fitness Pro 7,Sports,Fitness,Sable,68.07,103.6,2025-08-07,1
+P1137,Verity Fitness Studio 6,Sports,Fitness,Verity,77.69,120.09,2023-03-23,0
+P1138,Castor Cycling Go 3,Sports,Cycling,Castor,38.56,60.91,2023-01-10,1
+P1139,Aurora Team Sports Essential 7,Sports,Team Sports,Aurora,66.05,99.62,2025-08-15,1
+P1140,Aurora Baby Care Studio 8,Toys & Baby,Baby Care,Aurora,32.92,56.35,2025-05-11,1
+P1141,Luma Baby Care Essential 3,Toys & Baby,Baby Care,Luma,17.5,34.12,2024-05-18,1
+P1142,Nordvik Toys Max 6,Toys & Baby,Toys,Nordvik,19.94,38.29,2024-02-07,0
+P1143,Juniper Baby Care Pro 3,Toys & Baby,Baby Care,Juniper,13.04,23.04,2025-03-25,1
+P1144,Aurora Baby Care Pro 3,Toys & Baby,Baby Care,Aurora,12.86,21.81,2024-10-02,1
+P1145,Verity Baby Care Classic 4,Toys & Baby,Baby Care,Verity,32.49,60.89,2025-07-17,1
+P1146,Luma Learning Max 4,Toys & Baby,Learning,Luma,23.09,43.66,2025-08-23,1
+P1147,Marlowe Learning Pro 6,Toys & Baby,Learning,Marlowe,28.39,49.91,2024-09-20,1
+P1148,Sable Toys Studio 3,Toys & Baby,Toys,Sable,19.75,33.61,2025-01-27,1
+P1149,Nordvik Toys Essential 3,Toys & Baby,Toys,Nordvik,19.49,35.62,2024-07-25,1
+P1150,Pavo Toys Essential 2,Toys & Baby,Toys,Pavo,22.27,41.09,2023-03-15,1
+P1151,Nordvik Learning Studio 3,Toys & Baby,Learning,Nordvik,28.27,49.19,2025-01-01,1
+P1152,Sable Baby Care Classic 9,Toys & Baby,Baby Care,Sable,19.63,34.54,2025-05-11,1
+P1153,Pavo Toys Pro 9,Toys & Baby,Toys,Pavo,20.11,35.9,2024-08-24,1
+P1154,Luma Learning Essential 1,Toys & Baby,Learning,Luma,19.1,34.34,2024-03-30,1
+P1155,Pavo Learning Max 2,Toys & Baby,Learning,Pavo,35.98,66.42,2024-10-12,0
+P1156,Orbit Baby Care Studio 6,Toys & Baby,Baby Care,Orbit,23.47,41.23,2025-08-01,1
+P1157,Sable Baby Care Pro 1,Toys & Baby,Baby Care,Sable,26.88,50.92,2023-08-31,1
+P1158,Orbit Learning Classic 4,Toys & Baby,Learning,Orbit,25.44,45.69,2024-12-27,1
+P1159,Marlowe Learning Lite 4,Toys & Baby,Learning,Marlowe,46.02,83.6,2024-06-26,1
+P1160,Pavo Toys Go 2,Toys & Baby,Toys,Pavo,22.15,40.04,2024-01-22,1
+P1161,Halcyon Baby Care Max 9,Toys & Baby,Baby Care,Halcyon,19.45,36.61,2024-02-11,1
+P1162,Juniper Baby Care Go 3,Toys & Baby,Baby Care,Juniper,25.98,44.14,2023-05-29,1
+P1163,Sable Baby Care Lite 6,Toys & Baby,Baby Care,Sable,34.54,59.09,2025-06-17,1
+P1164,Orbit Toys Classic 8,Toys & Baby,Toys,Orbit,14.22,25.02,2025-02-19,0
+P1165,Castor Baby Care Studio 1,Toys & Baby,Baby Care,Castor,16.14,27.7,2024-07-10,1
+P1166,Juniper Learning Essential 7,Toys & Baby,Learning,Juniper,26.56,47.32,2023-04-07,1
+P1167,Aurora Toys Max 4,Toys & Baby,Toys,Aurora,35.33,65.09,2024-01-01,1
+P1168,Marlowe Learning Classic 8,Toys & Baby,Learning,Marlowe,51.79,98.79,2024-04-28,1
+P1169,Sable Stationery Studio 5,Books & Media,Stationery,Sable,9.83,14.78,2024-07-23,1
+P1170,Pavo Books Classic 8,Books & Media,Books,Pavo,19.8,29.5,2023-10-30,1
+P1171,Pavo Games Classic 3,Books & Media,Games,Pavo,10.83,16.95,2023-08-31,0
+P1172,Nordvik Games Essential 5,Books & Media,Games,Nordvik,14.71,23.76,2025-06-19,1
+P1173,Luma Stationery Lite 4,Books & Media,Stationery,Luma,10.59,15.3,2022-12-30,1
+P1174,Halcyon Stationery Lite 7,Books & Media,Stationery,Halcyon,22.13,31.63,2024-09-05,1
+P1175,Marlowe Stationery Go 2,Books & Media,Stationery,Marlowe,19.71,32.62,2024-09-04,1
+P1176,Halcyon Games Max 3,Books & Media,Games,Halcyon,12.24,19.15,2025-06-23,1
+P1177,Aurora Stationery Studio 9,Books & Media,Stationery,Aurora,5.55,8.84,2024-04-26,1
+P1178,Sable Books Classic 3,Books & Media,Books,Sable,21.1,32.67,2022-11-21,1
+P1179,Juniper Stationery Max 9,Books & Media,Stationery,Juniper,16.96,26.49,2023-10-08,1
+P1180,Nordvik Games Lite 8,Books & Media,Games,Nordvik,10.66,17.05,2024-12-17,1
+P1181,Pavo Stationery Studio 2,Books & Media,Stationery,Pavo,19.3,31.0,2024-02-26,1
+P1182,Castor Stationery Classic 6,Books & Media,Stationery,Castor,11.98,19.64,2024-07-28,1
+P1183,Marlowe Books Max 9,Books & Media,Books,Marlowe,8.2,12.52,2025-02-05,1
+P1184,Kestrel Books Classic 2,Books & Media,Books,Kestrel,14.76,22.61,2025-06-03,1
+P1185,Sable Books Studio 8,Books & Media,Books,Sable,11.36,16.99,2023-02-08,1
+P1186,Aurora Stationery Go 5,Books & Media,Stationery,Aurora,14.74,22.81,2024-11-16,0
+P1187,Aurora Stationery Pro 2,Books & Media,Stationery,Aurora,27.84,46.05,2025-08-12,1
+P1188,Pavo Books Max 6,Books & Media,Books,Pavo,10.84,16.29,2025-08-19,1
+P1189,Orbit Stationery Classic 2,Books & Media,Stationery,Orbit,11.55,17.34,2023-05-08,1
+P1190,Sable Stationery Max 9,Books & Media,Stationery,Sable,6.65,9.5,2024-01-15,1
+P1191,Kestrel Books Pro 7,Books & Media,Books,Kestrel,19.86,29.31,2024-07-28,1
+P1192,Kestrel Books Pro 4,Books & Media,Books,Kestrel,19.95,29.72,2024-12-04,0
+P1193,Sable Snacks Go 6,Grocery,Snacks,Sable,15.04,20.75,2024-06-20,1
+P1194,Verity Health Food Essential 3,Grocery,Health Food,Verity,10.01,13.23,2024-08-09,1
+P1195,Marlowe Health Food Studio 7,Grocery,Health Food,Marlowe,5.04,6.69,2023-12-30,1
+P1196,Luma Beverages Essential 7,Grocery,Beverages,Luma,16.52,20.65,2025-07-25,1
+P1197,Luma Health Food Classic 2,Grocery,Health Food,Luma,13.18,17.71,2024-05-08,1
+P1198,Aurora Snacks Go 9,Grocery,Snacks,Aurora,8.49,11.92,2023-06-17,1
+P1199,Pavo Beverages Lite 4,Grocery,Beverages,Pavo,28.61,38.27,2023-12-18,1
+P1200,Verity Health Food Essential 8,Grocery,Health Food,Verity,17.46,24.2,2024-02-27,1
+P1201,Marlowe Health Food Go 4,Grocery,Health Food,Marlowe,20.48,29.45,2024-12-05,1
+P1202,Sable Beverages Max 9,Grocery,Beverages,Sable,14.51,18.37,2024-09-07,1
+P1203,Pavo Beverages Studio 6,Grocery,Beverages,Pavo,15.38,20.63,2023-04-29,1
+P1204,Marlowe Health Food Go 1,Grocery,Health Food,Marlowe,7.65,10.95,2024-12-28,0
+P1205,Castor Snacks Essential 8,Grocery,Snacks,Castor,20.86,28.39,2024-09-12,1
+P1206,Sable Snacks Pro 9,Grocery,Snacks,Sable,14.82,18.36,2025-02-16,1
+P1207,Luma Beverages Go 6,Grocery,Beverages,Luma,9.84,13.07,2023-08-07,1
+P1208,Verity Snacks Go 1,Grocery,Snacks,Verity,10.36,14.8,2023-02-10,1
+P1209,Sable Beverages Studio 6,Grocery,Beverages,Sable,11.43,14.44,2024-06-08,1
+P1210,Sable Snacks Lite 6,Grocery,Snacks,Sable,17.4,22.63,2022-11-23,1
+P1211,Luma Health Food Lite 7,Grocery,Health Food,Luma,18.13,25.56,2024-09-30,1
+P1212,Orbit Beverages Classic 7,Grocery,Beverages,Orbit,22.51,28.47,2025-07-26,1
+P1213,Castor Snacks Max 3,Grocery,Snacks,Castor,10.58,13.18,2024-10-03,1
+P1214,Nordvik Beverages Max 3,Grocery,Beverages,Nordvik,20.85,28.87,2024-12-03,1
+P1215,Nordvik Beverages Pro 3,Grocery,Beverages,Nordvik,6.45,9.18,2024-01-22,1
+P1216,Sable Health Food Classic 7,Grocery,Health Food,Sable,13.54,17.78,2022-11-19,1
+P1217,Nordvik Beverages Classic 5,Grocery,Beverages,Nordvik,16.19,22.79,2023-08-08,1
+P1218,Luma Snacks Lite 8,Grocery,Snacks,Luma,11.9,16.53,2024-07-07,1
+P1219,Nordvik Beverages Max 3,Grocery,Beverages,Nordvik,12.72,17.13,2023-09-10,1
+P1220,Kestrel Health Food Studio 8,Grocery,Health Food,Kestrel,14.52,18.66,2025-07-24,1
+P1221,Verity Snacks Essential 9,Grocery,Snacks,Verity,12.52,16.53,2023-05-10,1

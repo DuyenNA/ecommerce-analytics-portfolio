@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run full pipeline",
+      "type": "shell",
+      "command": "bash scripts/run_all.sh",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Rebuild warehouse (SQL views)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python src/build_warehouse.py",
+      "windows": {
+        "command": "& \"${workspaceFolder}\\.venv\\Scripts\\python.exe\" src/build_warehouse.py"
+      },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Rebuild reports",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python src/build_dashboard.py && ${workspaceFolder}/.venv/bin/python src/build_excel_report.py && ${workspaceFolder}/.venv/bin/python src/build_summary.py",
+      "windows": {
+        "command": "& \"${workspaceFolder}\\.venv\\Scripts\\python.exe\" src/build_dashboard.py; & \"${workspaceFolder}\\.venv\\Scripts\\python.exe\" src/build_excel_report.py; & \"${workspaceFolder}\\.venv\\Scripts\\python.exe\" src/build_summary.py"
+      },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Open dashboard",
+      "type": "shell",
+      "command": "open reports/dashboard.html",
+      "linux": { "command": "xdg-open reports/dashboard.html" },
+      "windows": { "command": "start reports\\dashboard.html" },
+      "presentation": { "reveal": "silent" },
+      "problemMatcher": []
+    }
+  ]
+}

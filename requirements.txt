@@ -1,0 +1,11 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+plotly>=5.22
+jupyterlab>=4.2
+notebook>=7.2
+ipykernel>=6.29
+nbformat>=5.10
+nbconvert>=7.16
+XlsxWriter>=3.2
+openpyxl>=3.1
